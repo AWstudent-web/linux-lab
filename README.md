@@ -1,3 +1,12 @@
-# linux-lab
+# Linux Lab Portfolio
+## Purpose
+This repository stores my Linux class lab files and GitHub practice.
 
-Today I learned how to pull updates from GitHub.
+## Skills Practiced
+- Linux terminal commands
+- Git add, commit, push, and pull
+- Markedown documentation
+- Evidence collection
+
+## Author
+Aaron Watson
